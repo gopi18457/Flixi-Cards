@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Font+Name&display=swap');
+
+
+*{
+    box-sizing: border-box;
+    font-family: "Madimi one",sans-serif;
+}
+body{
+    background: linear-gradient(to right, #2c7ad4, black 100%);
+}
+#one{
+    background-image: url(/img1.jpg);
+}
+#two{
+    background-image: url(/img2.jpg);
+}
+#three{
+    background-image: url(/img3.jpg);
+}
+#four{
+    background-image: url(/img4.jpg);
+}
+#five{
+    background-image: url(/img5.jpg);
+}
+#six{
+    background-image: url(/img6.jpg);
+}
+#seven{
+    background-image: url(/img7.jpg);
+}
+#heading{
+    background-color: rgba(211, 191, 37, 0.165);
+    display: flex;
+    justify-content: center;
+    border-radius: 20px;
+}
+.title{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    font-family: 'Font Name', cursive;
+}
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+
+}
+.container{
+    display: flex;
+    width: 60vw;
+}
+.frame{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    border-radius: 50px;
+    flex: 0.5;
+    margin: 10px;
+    position: relative;
+    transition: flex 700ms ease-in;
+}
+.frame h3{
+    font-size: 24px;
+    position: absolute;
+    bottom: 20px;
+    color:yellow;
+    left: 20px;
+    margin: 0;
+    opacity: 0;
+}
+.first{
+    flex: 5;
+}
+.first h3{
+    opacity: 1;
+    transition: opacity 0.3s ease-in 0.4s;
+}
+@media (max-width: 480px) {
+    .container{
+        width: 100vw;
+    }
+    .frame:nth-of-type(5),.frame:nth-of-type(1){
+        display: none;
+    }
+}
